@@ -2,7 +2,7 @@
 
 Copyright © 2026 Lera. The files in `assets/` are excluded from the MIT License that applies to the website code.
 
-## Rechka, Bobr, and Pinya
+## Rechka, Bobr, Pinya, and Achilles
 
 The following files are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/):
 
@@ -12,14 +12,18 @@ The following files are licensed under the [Creative Commons Attribution-NonComm
 - `assets/bobr-portrait.png`
 - `assets/pinya-cat-v2.webp`
 - `assets/pinya-portrait.png`
+- `assets/achilles-statue-v2.webp`
+- `assets/achilles-portrait.png`
 
 You may share and adapt these files for non-commercial purposes provided that you give appropriate credit, link to the license, and indicate whether changes were made.
 
 Suggested attribution:
 
-> Rechka, Bobr, and Pinya by Lera, licensed under CC BY-NC 4.0.
+> Rechka, Bobr, Pinya, and Achilles by Lera, licensed under CC BY-NC 4.0.
 
 The complete legal terms are available at <https://creativecommons.org/licenses/by-nc/4.0/legalcode>.
+
+Achilles is inspired by Ernst Herter’s sculpture *Dying Achilles*.
 
 ## Lumen
 
