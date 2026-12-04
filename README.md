@@ -26,3 +26,5 @@ This repository uses separate licenses for code and artwork:
 Lumen is an unofficial fan-made work inspired by Catbus from *My Neighbor Totoro*. This project is not affiliated with or endorsed by Studio Ghibli or any relevant rights holder.
 
 Yin-Yang portraits and sprite sheets are licensed under CC BY-NC 4.0 to the extent of Lera’s protectable original contributions; no exclusive rights are claimed in the traditional symbol. See `ASSETS-LICENSE.md`.
+
+Salem is unofficial fan art inspired by the animatronic cat from *Sabrina the Teenage Witch*. Its assets have limited personal, non-commercial use permission for Lera’s original contributions only; all underlying third-party rights are reserved. See `ASSETS-LICENSE.md`.

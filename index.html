@@ -234,6 +234,18 @@
           </span>
         </div>
       </article>
+      <article style="--accent:#b5bc82">
+        <img class="portrait" src="assets/salem-portrait.png" width="192" height="208" alt="Salem, a shabby black animatronic cat puppet with glassy green eyes">
+        <h2>Salem</h2>
+        <p>A delightfully shabby black cat puppet: glassy eyes, stiff little head turns, and a jaw that clicks through every complaint.</p>
+        <div class="actions">
+          <a class="install" data-pet="salem" href="#">Install</a>
+          <span class="copy-wrap">
+            <button class="copy-prompt" data-copy-pet="salem" type="button">Copy prompt</button>
+            <span class="prompt-tooltip" role="tooltip"></span>
+          </span>
+        </div>
+      </article>
     </section>
     <p class="installation-note">Installation requires ChatGPT Desktop with Pets support. “Install” opens the confirmation screen when supported; “Copy prompt” provides a chat-based fallback.</p>
     <footer>
@@ -245,6 +257,11 @@
   </main>
   <script>
     const pets = {
+      salem: {
+        name: 'Salem',
+        image: 'assets/salem-v2.webp',
+        description: 'An unofficial fan-made Salem from Sabrina the Teenage Witch, styled as a shabby black animatronic cat puppet. Mechanical head turns and a hinged jaw; the body, paws, and tail remain still.'
+      },
       'yin-yang': {
         name: 'Yin-Yang',
         image: 'assets/yin-yang-v2.webp',

@@ -59,6 +59,15 @@ The original photographers, sculpture and toy designers, and packaging rights ho
 
 To the extent that Lera owns protectable original contributions in these files, they are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Suggested attribution: “Yin-Yang pet assets by Lera, CC BY-NC 4.0.” This pet uses a newly generated rendition of the traditional yin-yang symbol, without a supplied third-party artwork reference. No exclusive rights are claimed in the traditional symbol itself. The license applies only to rights, if any, in these particular assets.
 
+## Salem
+
+- `assets/salem-v2.webp`
+- `assets/salem-portrait.png`
+
+Salem is unofficial fan art inspired by the animatronic cat from *Sabrina the Teenage Witch*, created from a user-supplied reference image. Salem, *Sabrina the Teenage Witch*, the original puppet design, reference photograph, and related underlying intellectual property belong to their respective rights holders. The reference photographer has not been verified. This project is not affiliated with or endorsed by those rights holders.
+
+These files are not covered by MIT or Creative Commons. To the extent that Lera owns protectable original contributions, Lera grants an individual user a limited, non-exclusive, non-transferable, royalty-free permission to download, install, and use the files locally in ChatGPT or Codex for personal, non-commercial purposes. Redistribution, modification, sale, sublicensing, commercial use, and inclusion in another product or collection are not authorized. This permission covers only rights, if any, held by Lera; it does not grant third-party rights. All other rights are reserved.
+
 ## No warranty
 
 All artwork and sprite sheets are provided “as is,” without warranties of any kind. Nothing in this file is legal advice or a representation that a particular use is non-infringing in any jurisdiction.
