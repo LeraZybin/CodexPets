@@ -21,4 +21,8 @@ This repository uses separate licenses for code and artwork:
 - `assets/lumen-night-catbus-v2.webp` is subject to a limited personal-use permission and a third-party rights notice. It is not covered by the MIT License or CC BY-NC 4.0. See `ASSETS-LICENSE.md`.
 - `assets/lumen-portrait.png` is subject to the same limited personal-use permission and notice.
 
+- Soda, Roly-Poly, and Hippo portraits and sprite sheets have limited personal, non-commercial use permission for Lera’s original contributions only; underlying third-party rights are reserved. See `ASSETS-LICENSE.md` for provenance and the full terms.
+
 Lumen is an unofficial fan-made work inspired by Catbus from *My Neighbor Totoro*. This project is not affiliated with or endorsed by Studio Ghibli or any relevant rights holder.
+
+Yin-Yang portraits and sprite sheets are licensed under CC BY-NC 4.0 to the extent of Lera’s protectable original contributions; no exclusive rights are claimed in the traditional symbol. See `ASSETS-LICENSE.md`.

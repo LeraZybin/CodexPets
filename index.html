@@ -186,6 +186,54 @@
           </span>
         </div>
       </article>
+      <article style="--accent:#ffd23f">
+        <img class="portrait" src="assets/soda-portrait.png" width="192" height="208" alt="Red and yellow box of baking soda">
+        <h2>Soda</h2>
+        <p>A red and yellow 500 g box of baking soda that stays perfectly still in every state.</p>
+        <div class="actions">
+          <a class="install" data-pet="soda" href="#">Install</a>
+          <span class="copy-wrap">
+            <button class="copy-prompt" data-copy-pet="soda" type="button">Copy prompt</button>
+            <span class="prompt-tooltip" role="tooltip"></span>
+          </span>
+        </div>
+      </article>
+      <article style="--accent:#ffa49d">
+        <img class="portrait" src="assets/nevalyashka-portrait.png" width="192" height="208" alt="Red roly-poly doll with blue eyes and a white collar">
+        <h2>Roly-Poly</h2>
+        <p>A Soviet roly-poly doll that rocks back to an upright position and spins a full turn while you work.</p>
+        <div class="actions">
+          <a class="install" data-pet="nevalyashka" href="#">Install</a>
+          <span class="copy-wrap">
+            <button class="copy-prompt" data-copy-pet="nevalyashka" type="button">Copy prompt</button>
+            <span class="prompt-tooltip" role="tooltip"></span>
+          </span>
+        </div>
+      </article>
+      <article style="--accent:#b4a38c">
+        <img class="portrait" src="assets/hippo-portrait.png" width="192" height="208" alt="Hippo, a weathered wooden playground sculpture with a hollow body">
+        <h2>Hippo</h2>
+        <p>A weathered wooden hippopotamus with a hollow body, perfectly still in every state.</p>
+        <div class="actions">
+          <a class="install" data-pet="hippo" href="#">Install</a>
+          <span class="copy-wrap">
+            <button class="copy-prompt" data-copy-pet="hippo" type="button">Copy prompt</button>
+            <span class="prompt-tooltip" role="tooltip"></span>
+          </span>
+        </div>
+      </article>
+      <article style="--accent:#dddddd">
+        <img class="portrait" src="assets/yin-yang-portrait.png" width="192" height="208" alt="Yin-Yang, a classic black-and-white circular symbol">
+        <h2>Yin-Yang</h2>
+        <p>A quiet symbol of balance. Spins while thinking or being dragged, turns toward the cursor, and stays still otherwise.</p>
+        <div class="actions">
+          <a class="install" data-pet="yin-yang" href="#">Install</a>
+          <span class="copy-wrap">
+            <button class="copy-prompt" data-copy-pet="yin-yang" type="button">Copy prompt</button>
+            <span class="prompt-tooltip" role="tooltip"></span>
+          </span>
+        </div>
+      </article>
     </section>
     <p class="installation-note">Installation requires ChatGPT Desktop with Pets support. “Install” opens the confirmation screen when supported; “Copy prompt” provides a chat-based fallback.</p>
     <footer>
@@ -197,6 +245,16 @@
   </main>
   <script>
     const pets = {
+      'yin-yang': {
+        name: 'Yin-Yang',
+        image: 'assets/yin-yang-v2.webp',
+        description: 'A classic black-and-white yin-yang symbol. Rotates while processing or being dragged, turns with the cursor, and remains motionless in all other states.'
+      },
+      hippo: {
+        name: 'Hippo',
+        image: 'assets/hippo-v2.webp',
+        description: 'A weathered wooden hippopotamus playground sculpture with a hollow body. Completely motionless in every state and look direction.'
+      },
       rechka: {
         name: 'Rechka',
         image: 'assets/rechka-otter-v2.webp',
@@ -216,6 +274,16 @@
         name: 'Achilles',
         image: 'assets/achilles-statue-v2.webp',
         description: 'A marble companion inspired by Ernst Herter’s Dying Achilles. The head, helmet, and crest move together by just half a degree, with gentle chest breathing while waiting and motionless arms.'
+      },
+      soda: {
+        name: 'Soda',
+        image: 'assets/soda-v2.webp',
+        description: 'A red and yellow 500 g box of baking soda that stays perfectly still in every state.'
+      },
+      nevalyashka: {
+        name: 'Roly-Poly',
+        image: 'assets/nevalyashka-v2.webp',
+        description: 'A Soviet roly-poly doll that rocks back to an upright position and spins a full turn while you work.'
       },
       pinya: {
         name: 'Pinya',

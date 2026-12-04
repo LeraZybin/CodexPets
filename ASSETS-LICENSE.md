@@ -40,6 +40,25 @@ This permission does not authorize redistribution, modification, sale, sublicens
 
 Except for the limited permission above, all rights in Lera's original contributions are reserved. All third-party rights are expressly reserved by their respective owners.
 
+## Soda, Roly-Poly, and Hippo
+
+Covered files:
+
+- `assets/soda-v2.webp` and `assets/soda-portrait.png` — **Soda**, based on a supplied reference of red-and-yellow baking-soda packaging.
+- `assets/nevalyashka-v2.webp` and `assets/nevalyashka-portrait.png` — **Roly-Poly**, based on a supplied reference of a Soviet-style roly-poly doll.
+- `assets/hippo-v2.webp` and `assets/hippo-portrait.png` — **Hippo**, based on a supplied photograph of a wooden hippopotamus playground sculpture.
+
+These files are not covered by MIT or CC BY-NC 4.0. To the extent that Lera owns protectable original contributions, Lera grants an individual user a limited, non-exclusive, non-transferable, royalty-free permission to download, install, and use these files locally in ChatGPT or Codex for personal, non-commercial purposes. Redistribution, modification, sale, sublicensing, commercial use, and inclusion in another product or collection are not authorized by this permission.
+
+The original photographers, sculpture and toy designers, and packaging rights holders have not been independently identified or verified. Reference images were supplied for creating these pets; this does not establish ownership or permission from their authors. Any rights in the source photographs, sculpture, toy design, packaging, branding, or other underlying material remain with their respective rights holders. This permission covers only rights, if any, held by Lera; it does not grant third-party rights or imply endorsement. All other rights are reserved.
+
+## Yin-Yang
+
+- `assets/yin-yang-v2.webp`
+- `assets/yin-yang-portrait.png`
+
+To the extent that Lera owns protectable original contributions in these files, they are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Suggested attribution: “Yin-Yang pet assets by Lera, CC BY-NC 4.0.” This pet uses a newly generated rendition of the traditional yin-yang symbol, without a supplied third-party artwork reference. No exclusive rights are claimed in the traditional symbol itself. The license applies only to rights, if any, in these particular assets.
+
 ## No warranty
 
 All artwork and sprite sheets are provided “as is,” without warranties of any kind. Nothing in this file is legal advice or a representation that a particular use is non-infringing in any jurisdiction.
