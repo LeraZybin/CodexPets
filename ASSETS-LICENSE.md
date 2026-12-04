@@ -68,6 +68,15 @@ Salem is unofficial fan art inspired by the animatronic cat from *Sabrina the Te
 
 These files are not covered by MIT or Creative Commons. To the extent that Lera owns protectable original contributions, Lera grants an individual user a limited, non-exclusive, non-transferable, royalty-free permission to download, install, and use the files locally in ChatGPT or Codex for personal, non-commercial purposes. Redistribution, modification, sale, sublicensing, commercial use, and inclusion in another product or collection are not authorized. This permission covers only rights, if any, held by Lera; it does not grant third-party rights. All other rights are reserved.
 
+## Ghostface
+
+- `assets/ghostface-v2.webp`
+- `assets/ghostface-portrait.png`
+
+Ghostface is an unofficial fan-made adaptation of a user-supplied image of the Ghostface costume mask associated with *Scream*. The mask design, character, source photograph, and related underlying intellectual property belong to their respective rights holders. The source photographer and permission to redistribute the source image have not been verified. This project is not affiliated with or endorsed by those rights holders. The supplied image was cut out and animated programmatically; no ownership of the underlying artwork is claimed.
+
+These files are not covered by MIT or Creative Commons. To the extent that Lera owns protectable original contributions, Lera grants an individual user a limited, non-exclusive, non-transferable, royalty-free permission to download, install, and use the files locally in ChatGPT or Codex for personal, non-commercial purposes. Redistribution, modification, sale, sublicensing, commercial use, and inclusion in another product or collection are not authorized. This permission covers only rights, if any, held by Lera; it does not grant third-party rights. All other rights are reserved.
+
 ## No warranty
 
 All artwork and sprite sheets are provided “as is,” without warranties of any kind. Nothing in this file is legal advice or a representation that a particular use is non-infringing in any jurisdiction.

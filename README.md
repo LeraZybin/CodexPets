@@ -28,3 +28,5 @@ Lumen is an unofficial fan-made work inspired by Catbus from *My Neighbor Totoro
 Yin-Yang portraits and sprite sheets are licensed under CC BY-NC 4.0 to the extent of Lera’s protectable original contributions; no exclusive rights are claimed in the traditional symbol. See `ASSETS-LICENSE.md`.
 
 Salem is unofficial fan art inspired by the animatronic cat from *Sabrina the Teenage Witch*. Its assets have limited personal, non-commercial use permission for Lera’s original contributions only; all underlying third-party rights are reserved. See `ASSETS-LICENSE.md`.
+
+Ghostface is an unofficial fan-made adaptation of a user-supplied mask image, with programmatic cloth animation. Underlying mask and photograph rights remain with their respective owners; see `ASSETS-LICENSE.md` for the limited terms.

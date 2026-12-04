@@ -246,6 +246,18 @@
           </span>
         </div>
       </article>
+      <article style="--accent:#c6c6d1">
+        <img class="portrait" src="assets/ghostface-portrait.png" width="192" height="208" alt="Ghostface, a white scream mask in a black fabric hood">
+        <h2>Ghostface</h2>
+        <p>A familiar white mask with gentle tilts and a soft black hood that sways behind each movement.</p>
+        <div class="actions">
+          <a class="install" data-pet="ghostface" href="#">Install</a>
+          <span class="copy-wrap">
+            <button class="copy-prompt" data-copy-pet="ghostface" type="button">Copy prompt</button>
+            <span class="prompt-tooltip" role="tooltip"></span>
+          </span>
+        </div>
+      </article>
     </section>
     <p class="installation-note">Installation requires ChatGPT Desktop with Pets support. “Install” opens the confirmation screen when supported; “Copy prompt” provides a chat-based fallback.</p>
     <footer>
@@ -257,6 +269,11 @@
   </main>
   <script>
     const pets = {
+      ghostface: {
+        name: 'Ghostface',
+        image: 'assets/ghostface-v2.webp',
+        description: 'An unofficial fan-made Ghostface mask in a black fabric hood. The rigid mask gently tilts while the loose cloth follows with a slight delay. The eye openings and mouth keep their shape.'
+      },
       salem: {
         name: 'Salem',
         image: 'assets/salem-v2.webp',
