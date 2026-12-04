@@ -30,3 +30,5 @@ Yin-Yang portraits and sprite sheets are licensed under CC BY-NC 4.0 to the exte
 Salem is unofficial fan art inspired by the animatronic cat from *Sabrina the Teenage Witch*. Its assets have limited personal, non-commercial use permission for Lera’s original contributions only; all underlying third-party rights are reserved. See `ASSETS-LICENSE.md`.
 
 Ghostface is an unofficial fan-made adaptation of a user-supplied mask image, with programmatic cloth animation. Underlying mask and photograph rights remain with their respective owners; see `ASSETS-LICENSE.md` for the limited terms.
+
+AGV is an unofficial fan-made helmet companion. The brand, logo, helmet design, and reference photograph remain subject to third-party rights; see `ASSETS-LICENSE.md`.

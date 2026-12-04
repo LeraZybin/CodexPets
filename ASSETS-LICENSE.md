@@ -77,6 +77,15 @@ Ghostface is an unofficial fan-made adaptation of a user-supplied image of the G
 
 These files are not covered by MIT or Creative Commons. To the extent that Lera owns protectable original contributions, Lera grants an individual user a limited, non-exclusive, non-transferable, royalty-free permission to download, install, and use the files locally in ChatGPT or Codex for personal, non-commercial purposes. Redistribution, modification, sale, sublicensing, commercial use, and inclusion in another product or collection are not authorized. This permission covers only rights, if any, held by Lera; it does not grant third-party rights. All other rights are reserved.
 
+## AGV
+
+- `assets/agv-v2.webp`
+- `assets/agv-portrait.png`
+
+AGV is an unofficial fan-made helmet companion based on a user-supplied product-image reference, with generated artwork and animated visor reflections. The AGV name and logo, helmet design, reference photograph, and related underlying intellectual property belong to their respective rights holders. The reference photographer has not been verified. This project is not affiliated with or endorsed by AGV or any relevant rights holder. No ownership of the brand, logo, or underlying helmet design is claimed.
+
+These files are not covered by MIT or Creative Commons. To the extent that Lera owns protectable original contributions, Lera grants an individual user a limited, non-exclusive, non-transferable, royalty-free permission to download, install, and use the files locally in ChatGPT or Codex for personal, non-commercial purposes. Redistribution, modification, sale, sublicensing, commercial use, and inclusion in another product or collection are not authorized. This permission covers only rights, if any, held by Lera; it does not grant third-party rights. All other rights are reserved.
+
 ## No warranty
 
 All artwork and sprite sheets are provided “as is,” without warranties of any kind. Nothing in this file is legal advice or a representation that a particular use is non-infringing in any jurisdiction.

@@ -258,6 +258,18 @@
           </span>
         </div>
       </article>
+      <article style="--accent:#c0c6d0">
+        <img class="portrait" src="assets/agv-portrait.png" width="192" height="208" alt="AGV, a glossy black motorcycle helmet with an opaque mirrored visor">
+        <h2>AGV</h2>
+        <p>A glossy black helmet with an opaque mirrored visor. Turns to follow your input, with two silver reflections that move while you work.</p>
+        <div class="actions">
+          <a class="install" data-pet="agv" href="#">Install</a>
+          <span class="copy-wrap">
+            <button class="copy-prompt" data-copy-pet="agv" type="button">Copy prompt</button>
+            <span class="prompt-tooltip" role="tooltip"></span>
+          </span>
+        </div>
+      </article>
     </section>
     <p class="installation-note">Installation requires ChatGPT Desktop with Pets support. “Install” opens the confirmation screen when supported; “Copy prompt” provides a chat-based fallback.</p>
     <footer>
@@ -269,6 +281,11 @@
   </main>
   <script>
     const pets = {
+      agv: {
+        name: 'AGV',
+        image: 'assets/agv-v2.webp',
+        description: 'An unofficial fan-made black AGV helmet with an opaque mirrored visor. Turns as a rigid helmet to follow input; two reflections move at different speeds while idle and working.'
+      },
       ghostface: {
         name: 'Ghostface',
         image: 'assets/ghostface-v2.webp',
